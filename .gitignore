@@ -1,0 +1,14 @@
+# Personal journal entries and exported backups
+我的手记/
+*.json
+*.ics
+.env
+.env.*
+# Local development and previews
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+output/
+site/
